@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Notebook Gamer",
+    "description": "Produto de teste: Notebook Gamer",
+    "categoryId": 1,
+    "price": 49.9,
+    "stock": 20
+  },
+  {
+    "name": "Mouse Sem Fio",
+    "description": "Produto de teste: Mouse Sem Fio",
+    "categoryId": 2,
+    "price": 87.33,
+    "stock": 25
+  },
+  {
+    "name": "Teclado Mecanico",
+    "description": "Produto de teste: Teclado Mecanico",
+    "categoryId": 3,
+    "price": 124.76,
+    "stock": 30
+  },
+  {
+    "name": "Monitor Ultrawide",
+    "description": "Produto de teste: Monitor Ultrawide",
+    "categoryId": 4,
+    "price": 162.19,
+    "stock": 35
+  },
+  {
+    "name": "Headset Bluetooth",
+    "description": "Produto de teste: Headset Bluetooth",
+    "categoryId": 5,
+    "price": 199.62,
+    "stock": 40
+  },
+  {
+    "name": "Webcam Full HD",
+    "description": "Produto de teste: Webcam Full HD",
+    "categoryId": 6,
+    "price": 237.05,
+    "stock": 45
+  },
+  {
+    "name": "Cadeira Ergonomica",
+    "description": "Produto de teste: Cadeira Ergonomica",
+    "categoryId": 7,
+    "price": 274.48,
+    "stock": 50
+  },
+  {
+    "name": "Mesa Digitalizadora",
+    "description": "Produto de teste: Mesa Digitalizadora",
+    "categoryId": 8,
+    "price": 311.91,
+    "stock": 55
+  },
+  {
+    "name": "Smartwatch",
+    "description": "Produto de teste: Smartwatch",
+    "categoryId": 9,
+    "price": 349.34,
+    "stock": 60
+  },
+  {
+    "name": "Caixa de Som Portatil",
+    "description": "Produto de teste: Caixa de Som Portatil",
+    "categoryId": 10,
+    "price": 386.77,
+    "stock": 65
+  },
+  {
+    "name": "Tablet 10 polegadas",
+    "description": "Produto de teste: Tablet 10 polegadas",
+    "categoryId": 1,
+    "price": 424.2,
+    "stock": 70
+  },
+  {
+    "name": "Carregador Turbo",
+    "description": "Produto de teste: Carregador Turbo",
+    "categoryId": 2,
+    "price": 461.63,
+    "stock": 75
+  },
+  {
+    "name": "SSD 1TB",
+    "description": "Produto de teste: SSD 1TB",
+    "categoryId": 3,
+    "price": 499.06,
+    "stock": 80
+  },
+  {
+    "name": "Roteador Wi-Fi 6",
+    "description": "Produto de teste: Roteador Wi-Fi 6",
+    "categoryId": 4,
+    "price": 536.49,
+    "stock": 85
+  },
+  {
+    "name": "Camera de Seguranca",
+    "description": "Produto de teste: Camera de Seguranca",
+    "categoryId": 5,
+    "price": 573.92,
+    "stock": 90
+  },
+  {
+    "name": "Livro de Testes",
+    "description": "Produto de teste: Livro de Testes",
+    "categoryId": 6,
+    "price": 611.35,
+    "stock": 95
+  },
+  {
+    "name": "Tenis de Corrida",
+    "description": "Produto de teste: Tenis de Corrida",
+    "categoryId": 7,
+    "price": 648.78,
+    "stock": 100
+  },
+  {
+    "name": "Garrafa Termica",
+    "description": "Produto de teste: Garrafa Termica",
+    "categoryId": 8,
+    "price": 686.21,
+    "stock": 105
+  },
+  {
+    "name": "Fone com Fio",
+    "description": "Produto de teste: Fone com Fio",
+    "categoryId": 9,
+    "price": 723.64,
+    "stock": 110
+  },
+  {
+    "name": "Hub USB-C",
+    "description": "Produto de teste: Hub USB-C",
+    "categoryId": 10,
+    "price": 761.07,
+    "stock": 115
+  }
+]
